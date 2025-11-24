@@ -1,0 +1,8 @@
+D:\GITHUB_Raynara\Isabelymartins\testekkkkkkkj\testekkkkkkkj\obj\Debug\net7.0-windows\testekkkkkkkj.csproj.AssemblyReference.cache
+D:\GITHUB_Raynara\Isabelymartins\testekkkkkkkj\testekkkkkkkj\obj\Debug\net7.0-windows\testekkkkkkkj.Form1.resources
+D:\GITHUB_Raynara\Isabelymartins\testekkkkkkkj\testekkkkkkkj\obj\Debug\net7.0-windows\testekkkkkkkj.Properties.Resources.resources
+D:\GITHUB_Raynara\Isabelymartins\testekkkkkkkj\testekkkkkkkj\obj\Debug\net7.0-windows\testekkkkkkkj.csproj.GenerateResource.cache
+D:\GITHUB_Raynara\Isabelymartins\testekkkkkkkj\testekkkkkkkj\obj\Debug\net7.0-windows\testekkkkkkkj.GeneratedMSBuildEditorConfig.editorconfig
+D:\GITHUB_Raynara\Isabelymartins\testekkkkkkkj\testekkkkkkkj\obj\Debug\net7.0-windows\testekkkkkkkj.AssemblyInfoInputs.cache
+D:\GITHUB_Raynara\Isabelymartins\testekkkkkkkj\testekkkkkkkj\obj\Debug\net7.0-windows\testekkkkkkkj.AssemblyInfo.cs
+D:\GITHUB_Raynara\Isabelymartins\testekkkkkkkj\testekkkkkkkj\obj\Debug\net7.0-windows\testekkkkkkkj.csproj.CoreCompileInputs.cache
